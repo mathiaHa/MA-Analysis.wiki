@@ -18,3 +18,4 @@
 ### Webjob SDK and SDK extension
 * [https://github.com/Azure/azure-webjobs-sdk](https://github.com/Azure/azure-webjobs-sdk)
 * [https://github.com/Azure/azure-webjobs-sdk-extensions](https://github.com/Azure/azure-webjobs-sdk-extensions)
+    * [Cron expression](https://en.wikipedia.org/wiki/Cron#CRON_expression)
