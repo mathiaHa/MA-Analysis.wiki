@@ -14,3 +14,7 @@
 * [https://docs.microsoft.com/fr-fr/azure/cosmos-db/local-emulator#developing-with-the-emulator](https://docs.microsoft.com/fr-fr/azure/cosmos-db/local-emulator#developing-with-the-emulator)
 * [https://feedback.azure.com/forums/169385-web-apps/suggestions/7334594-support-web-jobs-running-locally-on-the-storage-em](https://feedback.azure.com/forums/169385-web-apps/suggestions/7334594-support-web-jobs-running-locally-on-the-storage-em)
     * [https://github.com/Azure/azure-webjobs-sdk/issues/53](https://github.com/Azure/azure-webjobs-sdk/issues/53)
+
+### Webjob SDK and SDK extension
+* [https://github.com/Azure/azure-webjobs-sdk](https://github.com/Azure/azure-webjobs-sdk)
+* [https://github.com/Azure/azure-webjobs-sdk-extensions](https://github.com/Azure/azure-webjobs-sdk-extensions)
