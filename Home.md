@@ -5,6 +5,7 @@
 * [https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-create-web-jobs](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-create-web-jobs)
 * [https://stackoverflow.com/questions/41653688/asp-net-core-appsettings-json-update-in-code](https://stackoverflow.com/questions/41653688/asp-net-core-appsettings-json-update-in-code)
 * [https://buildazure.com/2017/03/08/azure-functions-vs-web-jobs-how-to-choose/](https://buildazure.com/2017/03/08/azure-functions-vs-web-jobs-how-to-choose/)
+* [https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-scheduled-function](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-scheduled-function)
 
 ### Manage configuration
 * [https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration#in-memory-provider-and-binding-to-a-poco-class](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration#in-memory-provider-and-binding-to-a-poco-class)
