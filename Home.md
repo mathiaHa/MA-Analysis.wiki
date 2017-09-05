@@ -3,4 +3,10 @@ Welcome to the MA-Analysis wiki!
 ### Choix Webjobs vs Azure function
 * [https://docs.microsoft.com/fr-fr/azure/azure-functions/functions-create-your-first-function-visual-studio](https://docs.microsoft.com/fr-fr/azure/azure-functions/functions-create-your-first-function-visual-studio)
 * [https://docs.microsoft.com/fr-fr/azure/azure-functions/functions-openapi-definition](https://docs.microsoft.com/fr-fr/azure/azure-functions/functions-openapi-definition)
-* 
+* [https://stackoverflow.com/questions/36610952/azure-webjobs-vs-azure-functions-how-to-choose](https://stackoverflow.com/questions/36610952/azure-webjobs-vs-azure-functions-how-to-choose)
+* [https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-create-web-jobs](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-create-web-jobs)
+* [https://stackoverflow.com/questions/41653688/asp-net-core-appsettings-json-update-in-code](https://stackoverflow.com/questions/41653688/asp-net-core-appsettings-json-update-in-code)
+* [https://buildazure.com/2017/03/08/azure-functions-vs-web-jobs-how-to-choose/](https://buildazure.com/2017/03/08/azure-functions-vs-web-jobs-how-to-choose/)
+
+### Manage configuration
+* [https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration#in-memory-provider-and-binding-to-a-poco-class](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration#in-memory-provider-and-binding-to-a-poco-class)
