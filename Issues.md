@@ -6,3 +6,4 @@
     * [https://docs.microsoft.com/fr-fr/azure/storage/common/storage-use-emulator#storage-emulator-command-line-tool-reference](https://docs.microsoft.com/fr-fr/azure/storage/common/storage-use-emulator#storage-emulator-command-line-tool-reference)
     * [https://docs.microsoft.com/fr-fr/azure/storage/common/storage-use-emulator](https://docs.microsoft.com/fr-fr/azure/storage/common/storage-use-emulator)
     * [https://github.com/Azure/azure-webjobs-sdk/issues/53](https://github.com/Azure/azure-webjobs-sdk/issues/53)
+    * [https://github.com/Azure/azure-webjobs-sdk/issues/753](https://github.com/Azure/azure-webjobs-sdk/issues/753)
