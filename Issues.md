@@ -1,5 +1,6 @@
 1. Start Azure storage 
 * conflict between cosmosdb and azure storage
+    * [C:\Program Files (x86)\Microsoft SDKs\Azure\Storage Emulator](C:\Program Files (x86)\Microsoft SDKs\Azure\Storage Emulator)
 * Enable to start azure storage
     * [https://github.com/Azure/azure-storage-net/issues/370](https://github.com/Azure/azure-storage-net/issues/370)
     * [https://stackoverflow.com/questions/24365307/azure-emulator-port-conflict-app-tries-to-connect-to-wrong-port](https://stackoverflow.com/questions/24365307/azure-emulator-port-conflict-app-tries-to-connect-to-wrong-port)
