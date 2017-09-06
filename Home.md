@@ -10,11 +10,14 @@
 ### Manage configuration
 * [https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration#in-memory-provider-and-binding-to-a-poco-class](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration#in-memory-provider-and-binding-to-a-poco-class)
 
-### CosmosDB emulator
+### CosmosDB emulator & azure storage emulator
+1. CosmosDB emulator : Storage used for needs
 * [https://docs.microsoft.com/fr-fr/azure/cosmos-db/local-emulator#developing-with-the-emulator](https://docs.microsoft.com/fr-fr/azure/cosmos-db/local-emulator#developing-with-the-emulator)
 * [https://feedback.azure.com/forums/169385-web-apps/suggestions/7334594-support-web-jobs-running-locally-on-the-storage-em](https://feedback.azure.com/forums/169385-web-apps/suggestions/7334594-support-web-jobs-running-locally-on-the-storage-em)
     * [https://github.com/Azure/azure-webjobs-sdk/issues/53](https://github.com/Azure/azure-webjobs-sdk/issues/53)
-
+* https://stackoverflow.com/questions/45244590/how-to-connect-to-azure-table-cosmos-storage-emulator
+2. Storage used for error management
+* 
 ### Webjob SDK and SDK extension
 * [https://github.com/Azure/azure-webjobs-sdk](https://github.com/Azure/azure-webjobs-sdk)
 * [https://github.com/Azure/azure-webjobs-sdk-extensions](https://github.com/Azure/azure-webjobs-sdk-extensions)
