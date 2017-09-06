@@ -1,5 +1,6 @@
 1. Start Azure storage 
 * conflict between cosmosdb and azure storage
+    * [https://stackoverflow.com/questions/37119066/change-running-ip-of-azure-storage-emulator](https://stackoverflow.com/questions/37119066/change-running-ip-of-azure-storage-emulator)
     * C:\Program Files (x86)\Microsoft SDKs\Azure\Storage EmulatorEmulator)
 * Enable to start azure storage
     * [https://github.com/Azure/azure-storage-net/issues/370](https://github.com/Azure/azure-storage-net/issues/370)
