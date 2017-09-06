@@ -15,7 +15,8 @@
 * [https://docs.microsoft.com/fr-fr/azure/cosmos-db/local-emulator#developing-with-the-emulator](https://docs.microsoft.com/fr-fr/azure/cosmos-db/local-emulator#developing-with-the-emulator)
 * [https://feedback.azure.com/forums/169385-web-apps/suggestions/7334594-support-web-jobs-running-locally-on-the-storage-em](https://feedback.azure.com/forums/169385-web-apps/suggestions/7334594-support-web-jobs-running-locally-on-the-storage-em)
     * [https://github.com/Azure/azure-webjobs-sdk/issues/53](https://github.com/Azure/azure-webjobs-sdk/issues/53)
-* https://stackoverflow.com/questions/45244590/how-to-connect-to-azure-table-cosmos-storage-emulator
+* [https://stackoverflow.com/questions/45244590/how-to-connect-to-azure-table-cosmos-storage-emulator](https://stackoverflow.com/questions/45244590/how-to-connect-to-azure-table-cosmos-storage-emulator)
+* [https://docs.microsoft.com/en-us/azure/cosmos-db/documentdb-dotnet-application](https://docs.microsoft.com/en-us/azure/cosmos-db/documentdb-dotnet-application)
 2. Storage used for error management
 * 
 ### Webjob SDK and SDK extension
