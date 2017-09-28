@@ -10,3 +10,5 @@ JToken             - abstract base class
        JProperty   - represents a JSON property (a name/JToken pair inside a JObject)
    JValue          - represents a primitive JSON value (string, number, boolean, null)
 ```
+# Git
+* [Manage git branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)
