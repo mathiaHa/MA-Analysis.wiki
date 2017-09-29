@@ -1,11 +1,13 @@
 # Python
 * [Documentation IPython](http://ipython.readthedocs.io/en/stable/index.html)
+* [install beside py2 and py3](https://stackoverflow.com/questions/30492623/using-both-python-2-x-and-python-3-x-in-ipython-notebook)
 ```
 conda create -n py36 python=3.6
 source activate py36
 conda install notebook ipykernel
 ipython kernel install --user
 ```
+
 # CSharp
 The JToken hierarchy looks like this:
 ```yarn
