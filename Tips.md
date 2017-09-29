@@ -1,6 +1,6 @@
 # Python
 * [Documentation IPython](http://ipython.readthedocs.io/en/stable/index.html)
-* ```python
+* ```
 conda create -n py36 python=3.6
 source activate py36
 conda install notebook ipykernel
