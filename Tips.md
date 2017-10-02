@@ -7,7 +7,7 @@ source activate py36
 conda install notebook ipykernel
 ipython kernel install --user
 ```
-
+* [Error Management](https://code.tutsplus.com/tutorials/professional-error-handling-with-python--cms-25950)
 # CSharp
 The JToken hierarchy looks like this:
 ```yarn
