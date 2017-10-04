@@ -9,6 +9,10 @@ ipython kernel install --user
 ```
 * [Error Management](https://code.tutsplus.com/tutorials/professional-error-handling-with-python--cms-25950)
 * [Cheat sheet](https://www.datacamp.com/community/data-science-cheatsheets)
+## Vizualisation 
+* [Notebook](http://shichaoji.com/)
+* [saborn](https://seaborn.pydata.org/index.html)
+
 # CSharp
 The JToken hierarchy looks like this:
 ```yarn
