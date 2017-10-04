@@ -9,6 +9,7 @@ ipython kernel install --user
 ```
 * [Error Management](https://code.tutsplus.com/tutorials/professional-error-handling-with-python--cms-25950)
 * [Cheat sheet](https://www.datacamp.com/community/data-science-cheatsheets)
+* [Datacamp](https://www.datacamp.com/community/tutorials)
 ## Vizualisation 
 * [Notebook](http://shichaoji.com/)
 * [saborn](https://seaborn.pydata.org/index.html)
