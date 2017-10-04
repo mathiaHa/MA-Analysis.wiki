@@ -13,6 +13,7 @@ ipython kernel install --user
 ## Vizualisation 
 * [Notebook](http://shichaoji.com/)
 * [saborn](https://seaborn.pydata.org/index.html)
+* [tomaugspurger.github.io](https://tomaugspurger.github.io/modern-6-visualization.html)
 
 # CSharp
 The JToken hierarchy looks like this:
