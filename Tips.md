@@ -14,7 +14,9 @@ ipython kernel install --user
 * [Notebook](http://shichaoji.com/)
 * [saborn](https://seaborn.pydata.org/index.html)
 * [tomaugspurger.github.io](https://tomaugspurger.github.io/modern-6-visualization.html)
-
+* [stats.stackexchange](https://stats.stackexchange.com)
+* [datacamp.com/community](https://www.datacamp.com/community/)
+* [insight](https://blog.insightdatascience.com/data-visualization-in-python-advanced-functionality-in-seaborn-20d217f1a9a6)
 # CSharp
 The JToken hierarchy looks like this:
 ```yarn
