@@ -17,8 +17,8 @@
     * [https://github.com/Azure/azure-webjobs-sdk/issues/53](https://github.com/Azure/azure-webjobs-sdk/issues/53)
 * [https://stackoverflow.com/questions/45244590/how-to-connect-to-azure-table-cosmos-storage-emulator](https://stackoverflow.com/questions/45244590/how-to-connect-to-azure-table-cosmos-storage-emulator)
 * [https://docs.microsoft.com/en-us/azure/cosmos-db/documentdb-dotnet-application](https://docs.microsoft.com/en-us/azure/cosmos-db/documentdb-dotnet-application)
-2. Storage used for error management
-* 
+3. CosmosDB limits
+* [https://stackoverflow.com/questions/40143986/azure-documentdb-storage-limits-what-exactly-do-they-mean](https://stackoverflow.com/questions/40143986/azure-documentdb-storage-limits-what-exactly-do-they-mean)
 ### Webjob SDK and SDK extension
 * [https://github.com/Azure/azure-webjobs-sdk](https://github.com/Azure/azure-webjobs-sdk)
 * [https://github.com/Azure/azure-webjobs-sdk-extensions](https://github.com/Azure/azure-webjobs-sdk-extensions)
